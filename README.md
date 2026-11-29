@@ -1,30 +1,9 @@
 # @exercism/codemirror-lang-dart
 
-This is Exercism's fork of
-[@codincod/codemirror-lang-dart](https://codeberg.org/reeven/codemirror-lang-dart),
-written by CodinCod. Exercism uses it in the Dart editor on
-[exercism.org](https://exercism.org). Our changes are on the `main` branch.
-
-The fork changes the completion. The grammar is upstream's.
-
-- Completion offers the names declared in the file that are in scope at the
-  cursor. That covers classes, mixins, enums and their values, extensions,
-  typedefs, functions, methods, getters and setters, fields, top-level and
-  local variables, parameters, type parameters, import prefixes, and the
-  variables bound by `for`, `catch` and patterns. Completion offers a local
-  variable after its declaration.
-- Completion offers snippets for `main`, functions, classes, mixins, enums,
-  extensions, typedefs, getters, `if`, `if case`, the `for` loops, `while`,
-  `do`, both kinds of `switch`, `try`, `throw` and `import`.
-- After a dot, completion offers the common members of the core types, and
-  nothing else. Completion is switched off inside strings and comments, except
-  inside a `${}` interpolation.
-
-The rest of this README is upstream's.
-
 This package implements Dart language support for the
 [CodeMirror](https://codemirror.net/) code editor, using a
 [Lezer](https://lezer.codemirror.net/) grammar written for this package.
+Exercism uses it in the Dart editor on [exercism.org](https://exercism.org).
 
 CodeMirror 6 has never shipped Dart, and no Lezer grammar for it existed before
 this one. What gets used instead is the C-family stream mode ported from
@@ -34,11 +13,7 @@ cursor is. It also predates most of the language: string interpolation,
 cascades, null safety, records and patterns all come out as plain text or as
 something else entirely.
 
-Written in part for [CodinCod](https://codincod.com/), a competitive coding
-platform, where it colours the editor people solve puzzles in.
-
-This code is released under an
-[MIT license](https://codeberg.org/reeven/codemirror-lang-dart/src/branch/master/LICENSE).
+This code is released under an [MIT license](LICENSE).
 
 ## Install
 
@@ -65,6 +40,21 @@ const view = new EditorView({
   extensions: [basicSetup, dart()]
 })
 ```
+
+## Completion
+
+- Completion offers the names declared in the file that are in scope at the
+  cursor. That covers classes, mixins, enums and their values, extensions,
+  typedefs, functions, methods, getters and setters, fields, top-level and
+  local variables, parameters, type parameters, import prefixes, and the
+  variables bound by `for`, `catch` and patterns. Completion offers a local
+  variable after its declaration.
+- Completion offers snippets for `main`, functions, classes, mixins, enums,
+  extensions, typedefs, getters, `if`, `if case`, the `for` loops, `while`,
+  `do`, both kinds of `switch`, `try`, `throw` and `import`.
+- After a dot, completion offers the common members of the core types, and
+  nothing else. Completion is switched off inside strings and comments, except
+  inside a `${}` interpolation.
 
 ## Coverage
 
@@ -144,3 +134,8 @@ npm install   # installs the dependencies and builds dist/
 npm run build # regenerates the parser and rebuilds dist/
 npm test      # builds, then runs the tests
 ```
+
+## Contributing
+
+Please read about how to [contribute to Exercism](https://exercism.org/docs/building).
+Be sure to read the Exercism [Code of Conduct](https://exercism.org/docs/using/legal/code-of-conduct).
