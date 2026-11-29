@@ -1,3 +1,9 @@
+## 1.0.0
+
+This is Exercism's first release of the package, published as
+`@exercism/codemirror-lang-dart`. It adds completion of the names in scope,
+snippets, and the common members of the core types after a dot.
+
 ## 0.1.1 (2026-08-06)
 
 The repository link, which npm renders as a link and a browser cannot follow
