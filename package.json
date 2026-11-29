@@ -1,6 +1,6 @@
 {
   "name": "@exercism/codemirror-lang-dart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dart language support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -46,7 +46,7 @@
   "homepage": "https://github.com/exercism/codemirror-lang-dart",
   "repository": {
     "type": "git",
-    "url": "https://github.com/exercism/codemirror-lang-dart"
+    "url": "git+https://github.com/exercism/codemirror-lang-dart.git"
   },
   "publishConfig": {
     "access": "public"
