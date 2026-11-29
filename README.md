@@ -40,6 +40,12 @@ platform, where it colours the editor people solve puzzles in.
 This code is released under an
 [MIT license](https://codeberg.org/reeven/codemirror-lang-dart/src/branch/master/LICENSE).
 
+## Install
+
+```bash
+npm install @exercism/codemirror-lang-dart
+```
+
 ## Usage
 
 ```javascript
@@ -131,15 +137,10 @@ reading `..` at the precedence of `.` costs no level, no conflict and no
 lookahead. The tree says `(a..b)()` where Dart says `a..(b())`; every token in
 it is still coloured by what it is.
 
-## Development
+## Building and testing
 
 ```bash
-npm test                    # build, then the parse specs and the editor tests
-npm run corpus <directory>  # error nodes over a directory of real Dart
+npm install   # installs the dependencies and builds dist/
+npm run build # regenerates the parser and rebuilds dist/
+npm test      # builds, then runs the tests
 ```
-
-`npm run corpus` is what decides whether the grammar is finished. No corpus
-ships with the package, because none of that code is ours to redistribute;
-point it at a checkout of anything large and it will group the report by the
-project each file came from, so a package that drags the total down names
-itself.
